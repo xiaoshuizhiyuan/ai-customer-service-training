@@ -15,9 +15,10 @@ code/
 ├── day2/rag_kb.py         # V2 RAG 知识库搭建与检索
 ├── day3/react_agent.py    # V3 ReAct 工具调用 Agent
 ├── day4/multi_agent.py    # V4 LangGraph 多 Agent 编排
-└── day5/
-    ├── fastapi_app.py     # V5 FastAPI 服务化
-    └── README_day5.md     # Day5 单独说明
+├── day5/
+│   ├── fastapi_app.py     # V5 FastAPI 服务化
+│   └── README_day5.md     # Day5 单独说明
+└── tasks/                 # 5 天学习任务单（学生版 Word 文档，01~05）
 ```
 
 > **所有命令都要在 `code/` 根目录（本文件夹）下执行**。代码里有路径修正，从其他目录启动可能找不到 `common.py`。
